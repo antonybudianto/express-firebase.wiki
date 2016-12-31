@@ -17,3 +17,4 @@ You may take a look at [this Firebase blog: Where does Firebase fit in your app?
 With this starter, you can start your **own Application Server** to be consumed by your Firebase app, while using Firebase Auth for authorization. 
 
 The client app just need to request to the server with `Authorization: Bearer <firebase-access-token>` header.
+On the server, each request to `/api` will be checked by middleware, if the token is good, the response will be injected with `user` variable which you can access with `req.locals.user`
