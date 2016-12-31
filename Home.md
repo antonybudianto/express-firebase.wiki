@@ -5,7 +5,7 @@ You may currently have a serverless Firebase app, seems good for simple applicat
 But as the app grows, you may need a server which offers:
 - 3rd party integrations
   - Stripe, Paypal, etc.
-  - yes, you must not store their **secret key** on client side!
+  - yes, you must not store their **secrets key** on client side!
 - Custom Authentication
 - Server-side capable operations
   - Logic that must be kept/run on trusted server
