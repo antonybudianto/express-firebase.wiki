@@ -10,4 +10,4 @@ But as the app grows, you may need a **server** which offers:
   - Logic that must be kept/run on trusted server
   - Hardware intensive operations that cannot be run on client browser/devices
 
-You may take a look at [this Firebase blog: Where does Firebase fit in your app?](https://firebase.googleblog.com/2013/03/where-does-firebase-fit-in-your-app.html)
+> You can take a look at [this Firebase blog: Where does Firebase fit in your app?](https://firebase.googleblog.com/2013/03/where-does-firebase-fit-in-your-app.html)
