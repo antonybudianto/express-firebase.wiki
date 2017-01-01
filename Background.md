@@ -1,4 +1,3 @@
-## Background
 You may currently have a **serverless** Firebase app, seems good for simple application.
 
 But as the app grows, you may need a **server** which offers:
