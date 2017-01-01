@@ -20,6 +20,6 @@ With this starter, you can start your **own Application Server** to be consumed 
 
 The client app just need to request to the server with `Authorization: Bearer <firebase-access-token>` header.
 
-On the server, each request to `/api` will be checked by middleware, if the token is good, the response will be injected with decodedToken as `user` variable which you can access with `response.locals.user`, otherwise, it will send 401 response.
+On the server, each request to `/api` will be checked by middleware. If the token is good, the response will be injected with decodedToken as `user` variable which you can access with `response.locals.user`, otherwise, it will send 401 response.
 
 The middleware can also be applied to other routes as well, feel free to custom it your way.
