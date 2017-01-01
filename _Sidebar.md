@@ -1,1 +1,1 @@
-Please give a ⭐️ to support us!
+Please give a ⭐️ to support this starter!
