@@ -1,5 +1,6 @@
 Welcome to the express-firebase wiki!
 
+## Background
 You may currently have a **serverless** Firebase app, seems good for simple application.
 
 But as the app grows, you may need a **server** which offers:
@@ -14,6 +15,7 @@ But as the app grows, you may need a **server** which offers:
 
 You may take a look at [this Firebase blog: Where does Firebase fit in your app?](https://firebase.googleblog.com/2013/03/where-does-firebase-fit-in-your-app.html)
 
+## Introduction
 With this starter, you can start your **own Application Server** to be consumed by your Firebase app, while using Firebase Auth for authorization. 
 
 The client app just need to request to the server with `Authorization: Bearer <firebase-access-token>` header.
